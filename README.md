@@ -199,7 +199,9 @@ Finally, I learned that reconnaissance and scanning must always be performed wit
 
 <img width="1366" height="768" alt="report1" src="https://github.com/user-attachments/assets/8b81f754-3e64-4e0e-a72b-cda505164640" />
 
+
 <img width="719" height="768" alt="report2" src="https://github.com/user-attachments/assets/675dc241-96c5-4eb5-b87c-0b2df99ffc4d" />
+
 
 
 👤 Author
