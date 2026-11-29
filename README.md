@@ -196,4 +196,4 @@ Datus Ekwabi
 LinkedIn: www.linkedin.com/in/datus-ekwabi-43b622173
 ________________________________________
 📌 Project Information
-Program Name: Cybersecurity program at Networkwalks | Week: 04 | Repository: https://github.com/Datus20/NETWORKWALKS-DATUS-B084-WK-PM1-FOOTPRINTING-WITH-MULTIPLE-KALI-TOOLS
+Program Name: Cybersecurity program at Networkwalks | Week: 04 | Repository: https://github.com/Datus20/NETWORKWALKS-DATUS-B084-WK4-PM1-PENETRATION-TESTING-REPORT
