@@ -72,10 +72,15 @@ The example useful open ports available of **199.188.201.16** with the services
 - `26 - TFTP Trivial File transfer Protocol`
 
 
-## 4.2 Web Directories Sub Directories Brute forcing with Gobuster
+## 4.3 Web Directories Sub Directories Brute forcing with Gobuster
 
 For Website Application in order to find the directories and subdirectories which are hidden under the web application a Kali tool called **gobuster** used thru brute forcing by using the wordlists of the common directories/subdirectories to scan on the  target website Application
 Several Web Application directories were discovered by which contain some information about the website and the internal accessible login forms,
+
+## 4.4 Web Application attack  with OWASPZAP Appplication
+
+For Website Application attack were launched to determine the flaws in security system of the website application 
+Several Web Application login forms were determined that can be exploited easily by attacker using the **SQL injection** and gaining access to the login accounts which may contain some senstive information ,
 
 # 5. Risk Analysis / Impact
 
@@ -89,7 +94,7 @@ Based on the information collected during the footprinting and network scanning 
 | 4      | WAF technology identifiable                  | Wafw00f identified Ligthspeed Technilogies)                 | Reveals information about the web application’s security architecture                                    | **● Low**      |
 | 5      | Open Port Available on the Internet        | Several open exposed  ports available    | Open port may become the usefull for the attker to explore and view some files.                                                  | **●Critical**   |
 | 6      | Multiple Web Application Directories | Directories and subdirectories contain sensitive information     | Unknown or unauthorized devices may potentially be present on a network                                  | **●Critical**   |
-
+|  7    | Some of the Web login forms are vulnerable to SQL injection | Weblogin pages(*staff/Patient*) that contain sensitive information are vulnerable which can be easily exploited through  SQL injection | Unknown or unauthorized person may exploit weakness in SQL to obtain sensitive information such as Patient information/reports and staff information                                                                                                                | **●Critical**   |
 **Risk level key:** ● Critical ● Medium ● Low
 
 The risks above are observations from the footprinting and scanning exercises, were confirmed vulnerabilities.
@@ -131,11 +136,16 @@ Based on the observations from these activities, I recommend the following secur
 
 # 7. Conclusion
 
-During Week 2 of my Cybersecurity & Ethical Hacking internship, I completed practical activities covering footprinting, reconnaissance and network scanning.
+During Week 4 of my Cybersecurity & Ethical Hacking internship, I completed practical activities covering fWebsite penetration testing.
 
-In the footprinting activity, I used six Kali Linux tools to collect information about the target domain. I learned how WHOIS can provide domain information, WhatWeb can identify web technologies, Nslookup can resolve domain names, Curl can inspect HTTP headers, Wafw00f can identify a WAF, and DNSRecon can provide additional DNS information.
+In the footprinting activity, I used  Kali Linux tools to collect information about the target domain. I learned how WHOIS can provide domain information, WhatWeb can identify web technologies, Nslookup can resolve domain names, Curl can inspect HTTP headers, Wafw00f can identify a WAF, and Gobuster
 
-In the network scanning activity, I used Zenmap to identify my local network configuration and discover active hosts. I also collected IP and MAC address information and created a network topology.
+In the network scanning activity, I used Zenmap to identify open service port on the target Web Application Ip adddres
+
+Gobuster used to brute force in web application to find somr hidden directories and subdirectories which may contain somesensitive information about the target 
+
+Using OWASPZAP website penetrations testing by testing the security of the website, finding the flaws int the targeted website which may become weak point to the exploiters. i.e SQL injection
+
 
 The exercises showed me that information gathering is an important part of cybersecurity. Even before attempting to exploit a system, a security professional can learn a significant amount about an environment by carefully analyzing publicly available information and network responses.
 
