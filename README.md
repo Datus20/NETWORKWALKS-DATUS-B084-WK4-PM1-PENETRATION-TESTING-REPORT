@@ -97,6 +97,7 @@ Based on the information collected during the footprinting and network scanning 
 | 5      | Open Port Available on the Internet        | Several open exposed  ports available    | Open port may become the usefull for the attker to explore and view some files.                                                  | **●Critical**   |
 | 6      | Multiple Web Application Directories | Directories and subdirectories contain sensitive information     | Unknown or unauthorized devices may potentially be present on a network                                  | **●Critical**   |
 |  7    | Some of the Web login forms are vulnerable to SQL injection | Weblogin pages(*staff/Patient*) that contain sensitive information are vulnerable which can be easily exploited through  SQL injection | Unknown or unauthorized person may exploit weakness in SQL to obtain sensitive information such as Patient information/reports and staff information                                                                                                                | **●Critical**   |
+
 **Risk level key:** ● Critical ● Medium ● Low
 
 The risks above are observations from the footprinting and scanning exercises, were confirmed vulnerabilities.
