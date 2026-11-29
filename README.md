@@ -38,7 +38,9 @@ The table below lists each tool used in this report and its purpose.
 | wafw00f              | Detect whether a Web Application Firewall protects the site.     |
 | Zenmap (Nmap GUI)    | Scan the obtained IP for available open Ports                    |
 | gobuster             | Find the hidden directories on the server of target website.     |
-| hydra                | Using for Brute forcing user & pwd of the Login pages of Wab-application|                          | OWASP ZAP            | Finding Vulnerabilities  testing multiple security flaws in Web Application|
+| hydra                | Using for Brute forcing user & pwd of the Login pages of Wab-application|                          
+| OWASP ZAP            | Finding Vulnerabilities  testing multiple security flaws in Web Application|                       
+
 
 # 4. Activities Performed
 
