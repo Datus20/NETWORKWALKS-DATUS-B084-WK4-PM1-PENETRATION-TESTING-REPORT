@@ -182,10 +182,9 @@ Finally, I learned that reconnaissance and scanning must always be performed wit
 
 <img width="1366" height="768" alt="8 1Stakeholders medizora" src="https://github.com/user-attachments/assets/ee5f06e6-9b76-48f4-9476-0c2ab8c38a3b" />
 
-<img width="1366" height="768" alt="10 SQL injectable test" src="https://github.com/user-attachments/assets/b5e996ad-6784-4424-be95-577adc168910" />
 <img width="1366" height="768" alt="9 OWASPZAP mediroa" src="https://github.com/user-attachments/assets/46d087b3-bbe4-4f7a-a2f9-b86c306b9b55" />
 
-
+<img width="1366" height="768" alt="10 SQL injectable test" src="https://github.com/user-attachments/assets/b5e996ad-6784-4424-be95-577adc168910" />
 
 
 
