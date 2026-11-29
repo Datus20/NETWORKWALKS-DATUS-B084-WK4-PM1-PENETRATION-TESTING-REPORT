@@ -33,53 +33,49 @@ The table below lists each tool used in this report and its purpose.
 |---|---|
 | Kali Linux           | Operating systems used for reconnaissance activities             |
 | nslookup             | Resolve the domain name to its IP address using DNS.             |
-| Zenmap (Nmap GUI)    | Scan the obtained IP for available open Ports                    |
-| gobuster             | Find the hidden directories on the server of target website.     |
 | whatweb              | Fingerprint web technologies (server, CMS, plugins, IP).         |
 | curl -I              | Read the HTTP response headers of the website.                   |
 | wafw00f              | Detect whether a Web Application Firewall protects the site.     |
-| hydra                | Using for Brute forcing user & pwd of the Login pages of Wabapplication                            |
+| Zenmap (Nmap GUI)    | Scan the obtained IP for available open Ports                    |
+| gobuster             | Find the hidden directories on the server of target website.     |
+| hydra                | Using for Brute forcing user & pwd of the Login pages of Wab-application|                          | OWASP ZAP            | Finding Vulnerabilities  testing multiple security flaws in Web Application|
 
 # 4. Activities Performed
 
 ## 4.1 Footprinting & Reconnaissance
 
-I performed reconnaissance against the `networkwalks.com` domain using six Kali Linux tools: **WHOIS, WhatWeb, Nslookup, Curl, Wafw00f and DNSRecon**. Each tool was used to collect a different type of information about the target.
+I performed reconnaissance against the `medirozahospita.com` domain using six Kali Linux tools: **WhatWeb, Nslookup, Curl, Wafw00f**. Each tool was used to collect a different type of information about the target.
 
 First, I used **WHOIS** to obtain publicly available domain registration information and identify the domain’s name servers. The results provided information about the domain registration and hosting infrastructure.
 
-I then used **WhatWeb** to identify technologies used by the website. The results identified **WordPress 7.0.4** and **WP Download Manager 3.3.58**, along with other information exposed by the website.
+I then used **WhatWeb** to identify technologies used by the website. The results identified **openresty/1.31.1.1** and **X-Frane-Options**, along with other information exposed by the website.
 
-Using **Nslookup**, I resolved the domain name to its IP address. The provided result identified **192.232.216.135**.
+Using **Nslookup**, I resolved the domain name to its IP address. The provided result identified **199.188.201.16**.
 
-I used **Curl** with the `-I` option to inspect the HTTP response headers. This provided additional information about the web application and exposed the WordPress REST API endpoint `/wp-json/`.
+I used **Curl** with the `-I` option to inspect the HTTP response headers. This provided additional information about the web application and exposed.
 
-Next, I used **Wafw00f** to determine whether a Web Application Firewall was protecting the website. The result identified **ModSecurity (SpiderLabs)**.
+Next, I used **Wafw00f** to determine whether a Web Application Firewall was protecting the website. The result identified **Lightspeed(Lightspeed Technologies)**.
 
-Finally, I used **DNSRecon** to enumerate DNS records. The results provided information relating to name servers, mail servers, SPF/TXT records, service records and DNS software information.
 
 ## 4.2 Network Scanning with Zenmap
 
-For the second activity, I used **Zenmap** to perform network discovery on my local network. The practical required me to identify my local IP address and subnet, discover live hosts, identify their IP and MAC addresses, and generate a network topology.
+For the second activity, I used **Zenmap** to perform ports discovery on the target IP address of the Web applications
 
-I first used the Windows `ipconfig` command to identify my local IP address and LAN subnet. I then entered the subnet into Zenmap and selected **Ping Scan** to identify active hosts.
+I first nmap to determine the numbers of the open port available of the identified IP address an the services offerd by the open ports of the Web application IP address.
 
-The example results provided in the practical identified four live hosts:
+The example useful open ports available of **199.188.201.16** with the services
 
-- `172.16.1.1`
-- `172.16.1.247`
-- `172.16.1.249`
-- `172.16.1.248`
+- `53  - DNS service port`   
+- `80  - Http Service port`
+- `433 - Https Service port`
+- `21  - FTP File transfer Protocol`
+- `26 - TFTP Trivial File transfer Protocol`
 
-The example results also included four MAC addresses.
-- `2C:C8:1B:63:2F:D4`
-- `A0:00:4C:CB:3C:25`
-- `CA:DB:A1:B7:FB:69`
-- `B4:2E:99:6E:20:71`
 
-After completing the scan, I opened the **Topology** section in Zenmap, enabled the legend and saved the network topology in PDF format as required by the practical task.
+## 4.2 Web Directories Sub Directories Brute forcing with Gobuster
 
-**Note:** The actual subnet, number of hosts and addresses should be replaced with the results from my own network when submitting the report.
+For Website Application in order to find the directories and subdirectories which are hidden under the web application a Kali tool called **gobuster** used thru brute forcing by using the wordlists of the common directories/subdirectories to scan on the  target website Application
+Several Web Application directories were discovered by which contain some information about the website and the internal accessible login forms,
 
 # 5. Risk Analysis / Impact
 
@@ -87,18 +83,18 @@ Based on the information collected during the footprinting and network scanning 
 
 | **\#** | **Risk / Finding**                           | **Evidence / Observation**                                  | **Potential Impact**                                                                                            | **Risk Level** |
 |--------|----------------------------------------------|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------------|
-| 1      | Web technology information exposed           | WhatWeb identified WordPress and WP Download Manager        | Attackers may use exposed technology/version information to identify software requiring further security review | **● Medium**   |
-| 2      | Server IP address identifiable               | Nslookup resolved the domain to `192.232.216.135`           | Provides information about the network location of the web service                                              | **● Low**      |
-| 3      | HTTP technical information exposed           | Curl returned HTTP response headers and exposed `/wp-json/` | May assist technology fingerprinting and further enumeration                                                    | **● Low**      |
-| 4      | WAF technology identifiable                  | Wafw00f identified ModSecurity (SpiderLabs)                 | Reveals information about the web application’s security architecture                                           | **● Low**      |
-| 5      | DNS infrastructure information exposed       | DNSRecon identified DNS, mail and service-related records   | DNS information can help build a broader infrastructure profile                                                 | **● Medium**   |
-| 6      | Multiple live hosts visible on local network | Zenmap identified four live hosts in the example network    | Unknown or unauthorized devices may potentially be present on a network                                         | **● Medium**   |
+| 1      | Web technology information exposed       | WhatWeb identified openresty/1.31.1.1 and X-Frane-Options | Attackers may use exposed technology/version information to identify software requiring further security review   | **● Medium**   |
+| 2      | Server IP address identifiable               | Nslookup resolved the domain to `199.188.201.16`           | Provides information about the network location of the web service                                        | **● Low**      |
+| 3      | HTTP technical information exposed           | Curl returned HTTP response headers and exposed | May assist technology fingerprinting and further enumeration                                                         | **● Low**      |
+| 4      | WAF technology identifiable                  | Wafw00f identified Ligthspeed Technilogies)                 | Reveals information about the web application’s security architecture                                    | **● Low**      |
+| 5      | Open Port Available on the Internet        | Several open exposed  ports available    | Open port may become the usefull for the attker to explore and view some files.                                                  | **●Critical**   |
+| 6      | Multiple Web Application Directories | Directories and subdirectories contain sensitive information     | Unknown or unauthorized devices may potentially be present on a network                                  | **●Critical**   |
 
 **Risk level key:** ● Critical ● Medium ● Low
 
-The risks above are observations from the footprinting and scanning exercises, not confirmed vulnerabilities.
+The risks above are observations from the footprinting and scanning exercises, were confirmed vulnerabilities.
 
-The practical exercises primarily involved information gathering and host discovery. No exploitation or vulnerability validation was performed as part of these two modules.
+The practical exercises primarily involved information gathering and host discovery.  exploitation and vulnerability validation was performed as part of these modules.
 
 Therefore, the presence of information such as a software version, IP address or DNS record does not by itself mean that the system is vulnerable. Further authorized security testing would be required to confirm any actual vulnerability.
 
@@ -121,11 +117,11 @@ Based on the observations from these activities, I recommend the following secur
 5.  **Properly configure and monitor the WAF**  
     Keep the WAF (ModSecurity) enabled and tuned, since it already blocks naive attacks.
 
-6.  **Perform regular internal network discovery**  
-    Organizations should periodically scan their own networks to identify active devices.
+6.  **Perform regular Open Service Ports  discovery**  
+    Organizations should periodically scan their own networks to identify open service port which are exposed on the internet.
 
-7.  **Investigate unknown devices**  
-    Any unexpected device discovered during network scanning should be investigated and verified.
+7.  **Investigate exposed web Application directories**  
+    all the web application directories with sensitive information such as employee details and other members should be         maintained and accessible internally only with explicitly permission .
 
 8.  **Maintain network documentation**  
     Network topology and device information should be documented and updated regularly.
