@@ -38,7 +38,7 @@ The table below lists each tool used in this report and its purpose.
 | wafw00f              | Detect whether a Web Application Firewall protects the site.     |
 | Zenmap (Nmap GUI)    | Scan the obtained IP for available open Ports                    |
 | gobuster             | Find the hidden directories on the server of target website.     |
-| hydra                | Using for Brute forcing user & pwd of the Login pages of Wab-application|                          
+| Nikto                | Using for Scanning of the webserver or the files left open or accessible|                          
 | OWASP ZAP            | Finding Vulnerabilities  testing multiple security flaws in Web Application|                       
 
 
@@ -159,6 +159,34 @@ Finally, I learned that reconnaissance and scanning must always be performed wit
 # 8. Evidences Collected
 
 *Screenshots collected as evidence during the activities (stored in the `screenshots/` folder):*
+
+<img width="1366" height="768" alt="1 whois mdeizora" src="https://github.com/user-attachments/assets/523185cf-0d3d-4a91-a778-ba817788fa0e" />
+
+<img width="1366" height="768" alt="2 whatweb mediroza" src="https://github.com/user-attachments/assets/ffb484ef-583d-4893-b4ad-d28564f427f6" />
+
+<img width="1366" height="733" alt="3 nslookup mediroza" src="https://github.com/user-attachments/assets/b1ded8fd-df41-4985-b1a4-b00f1c0fd3ac" />
+
+<img width="1366" height="768" alt="3 1 curl mediroza" src="https://github.com/user-attachments/assets/f534f2db-e084-4f12-ac54-a1dbbbe77e12" />
+
+<img width="1366" height="768" alt="4 Wafw00f" src="https://github.com/user-attachments/assets/3b3fd83b-6c72-45cf-9608-d1fadbae5672" />
+
+<img width="1366" height="768" alt="5 Zen map" src="https://github.com/user-attachments/assets/0383b0bd-a142-46a3-b78b-1a2c7a5a3691" />
+
+<img width="1366" height="768" alt="6  gobuster med" src="https://github.com/user-attachments/assets/f49189b6-7ecf-4f3c-a8b9-885915d4d105" />
+
+<img width="1366" height="768" alt="7 1mediroza db download" src="https://github.com/user-attachments/assets/c03524cb-5e49-4617-ad34-3d4fd030a369" />
+
+<img width="1366" height="768" alt="7 2 Database medizora" src="https://github.com/user-attachments/assets/e67a8bb8-e7be-4023-a15b-cd72180dc528" />
+
+<img width="1366" height="768" alt="8 0 Database Mediroza" src="https://github.com/user-attachments/assets/18048344-f83b-4ac3-9604-fa0ea94fb875" />
+
+<img width="1366" height="768" alt="8 1Stakeholders medizora" src="https://github.com/user-attachments/assets/ee5f06e6-9b76-48f4-9476-0c2ab8c38a3b" />
+
+<img width="1366" height="768" alt="10 SQL injectable test" src="https://github.com/user-attachments/assets/b5e996ad-6784-4424-be95-577adc168910" />
+<img width="1366" height="768" alt="9 OWASPZAP mediroa" src="https://github.com/user-attachments/assets/46d087b3-bbe4-4f7a-a2f9-b86c306b9b55" />
+
+
+
 
 
 
