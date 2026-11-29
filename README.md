@@ -13,7 +13,7 @@ Web Application Penetration Testing
 | **Modules completed** | W4-PM4 Black-box Pentesting| 
 | **Client/Target** | 1. Medirozahospital (secured written permission already)<
 | **Permission secured from client?** | Yes |
-| **Milestone covered** | **M3:Attack (Cracking)**  M4:**Pentest Report** 
+| **Milestone covered** | **M3:Attack (Cracking)**  **M4:**Pentest Report** 
 
 # 1. Liability Disclaimer
 
@@ -160,23 +160,7 @@ Finally, I learned that reconnaissance and scanning must always be performed wit
 
 *Screenshots collected as evidence during the activities (stored in the `screenshots/` folder):*
 
-<img width="1050" height="590" alt="image" src="https://github.com/user-attachments/assets/50beb392-47a3-497b-989e-40bf5adf2dc4" />
 
-<img width="1050" height="590" alt="image" src="https://github.com/user-attachments/assets/8841a777-f047-4ae1-86cc-528f8edd658b" />
-
-<img width="1050" height="590" alt="image" src="https://github.com/user-attachments/assets/639e0477-4991-459c-a448-56eb1c86c73e" />
-
-<img width="1050" height="590" alt="image" src="https://github.com/user-attachments/assets/3e8ee98a-e700-4163-96e7-25b3339c9d63" />
-
-<img width="1050" height="590" alt="image" src="https://github.com/user-attachments/assets/ff13fa2f-e4fe-48a4-a83f-1647ac798b9a" />
-
-
-<img width="1050" height="591" alt="image" src="https://github.com/user-attachments/assets/58a344ec-aa48-4775-9d8a-8dae7a63b131" />
-
-
-<img width="1050" height="677" alt="image" src="https://github.com/user-attachments/assets/446f7311-0f62-4a67-a584-b05bb8d0bcde" />
-
-<img width="1050" height="636" alt="image" src="https://github.com/user-attachments/assets/fc5934c5-c5e3-4999-a914-199787b719e1" />
 
 
 
@@ -185,4 +169,4 @@ Datus Ekwabi
 LinkedIn: www.linkedin.com/in/datus-ekwabi-43b622173
 ________________________________________
 📌 Project Information
-Program Name: Cybersecurity program at Networkwalks | Week: 02 | Repository: https://github.com/Datus20/NETWORKWALKS-DATUS-B084-WK2-PM1-FOOTPRINTING-WITH-MULTIPLE-KALI-TOOLS
+Program Name: Cybersecurity program at Networkwalks | Week: 04 | Repository: https://github.com/Datus20/NETWORKWALKS-DATUS-B084-WK-PM1-FOOTPRINTING-WITH-MULTIPLE-KALI-TOOLS
