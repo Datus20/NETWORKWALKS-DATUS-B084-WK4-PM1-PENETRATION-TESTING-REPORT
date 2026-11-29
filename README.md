@@ -147,7 +147,7 @@ In the network scanning activity, I used Zenmap to identify open service port on
 
 Gobuster used to brute force in web application to find somr hidden directories and subdirectories which may contain somesensitive information about the target 
 
-Using OWASPZAP website penetrations testing by testing the security of the website, finding the flaws int the targeted website which may become weak point to the exploiters. i.e SQL injection
+Using OWASPZAP website penetrations testing by testing the security of the website, finding the flaws int the targeted website which may become weak point to the exploiters. i.e **SQL injection**
 
 
 The exercises showed me that information gathering is an important part of cybersecurity. Even before attempting to exploit a system, a security professional can learn a significant amount about an environment by carefully analyzing publicly available information and network responses.
