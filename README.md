@@ -13,7 +13,7 @@ Web Application Penetration Testing
 | **Modules completed** | W4-PM4 Black-box Pentesting| 
 | **Client/Target** | 1. Medirozahospital (secured written permission already)<
 | **Permission secured from client?** | Yes |
-| **Milestone covered** | **M3:Attack (Cracking)**  **M4:Pentest Report** 
+| **Milestone covered** | **M3:Attack (Cracking)** **M1:Website Attack **M2:Decrypting Retrieved files **M4:Pentest Report** 
 
 # 1. Liability Disclaimer
 
