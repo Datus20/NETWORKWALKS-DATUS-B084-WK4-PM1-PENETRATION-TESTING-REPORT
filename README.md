@@ -100,7 +100,7 @@ Based on the information collected during the footprinting and network scanning 
 
 **Risk level key:** ● Critical ● Medium ● Low
 
-The risks above are observations from the footprinting and scanning exercises, were confirmed vulnerabilities.
+The risks above are observations from the footprinting and scanning exercises, were confirmed vulnerabilities in Website Application *Login pages* and Website Directories exposed.
 
 The practical exercises primarily involved information gathering and host discovery.  exploitation and vulnerability validation was performed as part of these modules.
 
