@@ -104,7 +104,9 @@ The risks above are observations from the footprinting and scanning exercises, w
 
 The practical exercises primarily involved information gathering and host discovery.  exploitation and vulnerability validation was performed as part of these modules.
 
-Therefore, the presence of information such as a software version, IP address or DNS record does not by itself mean that the system is vulnerable. Further authorized security testing would be required to confirm any actual vulnerability.
+Therefore, the presence of information such as a software version, IP address or DNS record does not by itself mean that the system is vulnerable. 
+
+The Vulnerabilities were found in the there are **Open Ports** exposed to the public, Website **Directories** contain the sensitive information are exposed and also the **Web-login pages** are vulnerable to attacks which attacker may use to explore the internal sensitive information.   .
 
 # 6. Recommendations
 
